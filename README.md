@@ -157,9 +157,7 @@ For booking, provide the patient and doctor IDs as query parameters together wit
 
 ## Testing Resources
 
-The repository includes API testing notes and a Postman testing evidence PDF. The available test material covers patient and doctor operations, appointment booking and cancellation, retrieval scenarios, invalid identifiers, and validation cases.
-
-See `docs/TESTING-SUMMARY.md` and `Patient_Appointment_API_Testing_Screenshots.pdf`.
+The repository includes API testing notes covering patient and doctor operations, appointment booking and cancellation, retrieval scenarios, invalid identifiers, and validation cases. See `docs/TESTING-SUMMARY.md` for the available testing summary.
 
 ## Current Scope and Limitations
 
