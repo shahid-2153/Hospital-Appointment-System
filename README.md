@@ -35,7 +35,7 @@ The project follows a layered Spring Boot architecture that separates HTTP handl
 ```text
 src/
 └── main/
-    ├── java/com/abhinav/hospital/
+    ├── java/com/hospital/app/
     │   ├── controller/       # REST API controllers
     │   ├── entity/           # JPA entities and appointment status
     │   ├── exception/        # Custom exceptions and global handler
